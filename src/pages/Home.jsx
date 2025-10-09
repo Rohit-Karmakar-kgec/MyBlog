@@ -14,16 +14,17 @@ export default function Home() {
     }, []);
 
     return (
-        <div>
-            <Container>
-                <div className='w-full py-8'>
-                    {posts.map((post) => (
-                        <div className='flex flex-wrap'>
-                            <PostCard {...post}/>
-                        </div>
-                    ))}
-                </div>
-            </Container>
-        </div>
+        <h1>test</h1>
+        // <div>
+        //     <Container>
+        //         <div className='w-full py-8'>
+        //             {posts.map((post) => (
+        //                 <div className='flex flex-wrap'>
+        //                     <PostCard {...post}/>
+        //                 </div>
+        //             ))}
+        //         </div>
+        //     </Container>
+        // </div>
     )
 }

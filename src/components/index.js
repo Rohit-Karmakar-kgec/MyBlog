@@ -11,6 +11,7 @@ import Select from "./Select";
 import Signup from "./Signup";
 import PostForm from "./PostForm";
 import PostCard from "./PostCard";
+import AuthLayout from "./AuthLayout";
 
 export {
     Header,
@@ -25,5 +26,6 @@ export {
     Signup,
     Select,
     PostForm,
-    PostCard
+    PostCard,
+    AuthLayout
 }
